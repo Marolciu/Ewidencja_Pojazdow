@@ -1,0 +1,148 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\marol\\Desktop\\EwidencjaPojazdow\\WinForms\\EwidencjaPojazdow.WinForms\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC3A57E-1CCF-E148-9AAA-0743D0C9DDE4}|EwidencjaPojazdow.WinForms.csproj|c:\\users\\marol\\desktop\\ewidencjapojazdow\\winforms\\ewidencjapojazdow.winforms\\raportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CC3A57E-1CCF-E148-9AAA-0743D0C9DDE4}|EwidencjaPojazdow.WinForms.csproj|solutionrelative:raportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC3A57E-1CCF-E148-9AAA-0743D0C9DDE4}|EwidencjaPojazdow.WinForms.csproj|C:\\Users\\marol\\Desktop\\EwidencjaPojazdow\\WinForms\\EwidencjaPojazdow.WinForms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9CC3A57E-1CCF-E148-9AAA-0743D0C9DDE4}|EwidencjaPojazdow.WinForms.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC3A57E-1CCF-E148-9AAA-0743D0C9DDE4}|EwidencjaPojazdow.WinForms.csproj|c:\\users\\marol\\desktop\\ewidencjapojazdow\\winforms\\ewidencjapojazdow.winforms\\raportprzeglady.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}",
+      "RelativeMoniker": "D:0:0:{9CC3A57E-1CCF-E148-9AAA-0743D0C9DDE4}|EwidencjaPojazdow.WinForms.csproj|solutionrelative:raportprzeglady.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC3A57E-1CCF-E148-9AAA-0743D0C9DDE4}|EwidencjaPojazdow.WinForms.csproj|C:\\Users\\marol\\Desktop\\EwidencjaPojazdow\\WinForms\\EwidencjaPojazdow.WinForms\\raportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9CC3A57E-1CCF-E148-9AAA-0743D0C9DDE4}|EwidencjaPojazdow.WinForms.csproj|solutionrelative:raportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC3A57E-1CCF-E148-9AAA-0743D0C9DDE4}|EwidencjaPojazdow.WinForms.csproj|c:\\users\\marol\\desktop\\ewidencjapojazdow\\winforms\\ewidencjapojazdow.winforms\\pojazd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CC3A57E-1CCF-E148-9AAA-0743D0C9DDE4}|EwidencjaPojazdow.WinForms.csproj|solutionrelative:pojazd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC3A57E-1CCF-E148-9AAA-0743D0C9DDE4}|EwidencjaPojazdow.WinForms.csproj|c:\\users\\marol\\desktop\\ewidencjapojazdow\\winforms\\ewidencjapojazdow.winforms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CC3A57E-1CCF-E148-9AAA-0743D0C9DDE4}|EwidencjaPojazdow.WinForms.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC3A57E-1CCF-E148-9AAA-0743D0C9DDE4}|EwidencjaPojazdow.WinForms.csproj|c:\\users\\marol\\desktop\\ewidencjapojazdow\\winforms\\ewidencjapojazdow.winforms\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CC3A57E-1CCF-E148-9AAA-0743D0C9DDE4}|EwidencjaPojazdow.WinForms.csproj|solutionrelative:mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC3A57E-1CCF-E148-9AAA-0743D0C9DDE4}|EwidencjaPojazdow.WinForms.csproj|c:\\users\\marol\\desktop\\ewidencjapojazdow\\winforms\\ewidencjapojazdow.winforms\\pojazdraport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CC3A57E-1CCF-E148-9AAA-0743D0C9DDE4}|EwidencjaPojazdow.WinForms.csproj|solutionrelative:pojazdraport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PojazdRaport.cs",
+              "DocumentMoniker": "C:\\Users\\marol\\Desktop\\EwidencjaPojazdow\\WinForms\\EwidencjaPojazdow.WinForms\\PojazdRaport.cs",
+              "RelativeDocumentMoniker": "PojazdRaport.cs",
+              "ToolTip": "C:\\Users\\marol\\Desktop\\EwidencjaPojazdow\\WinForms\\EwidencjaPojazdow.WinForms\\PojazdRaport.cs",
+              "RelativeToolTip": "PojazdRaport.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T14:51:24.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RaportForm.cs",
+              "DocumentMoniker": "C:\\Users\\marol\\Desktop\\EwidencjaPojazdow\\WinForms\\EwidencjaPojazdow.WinForms\\RaportForm.cs",
+              "RelativeDocumentMoniker": "RaportForm.cs",
+              "ToolTip": "C:\\Users\\marol\\Desktop\\EwidencjaPojazdow\\WinForms\\EwidencjaPojazdow.WinForms\\RaportForm.cs",
+              "RelativeToolTip": "RaportForm.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAA9wG0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T14:34:37.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RaportForm.cs [Projekt]",
+              "DocumentMoniker": "C:\\Users\\marol\\Desktop\\EwidencjaPojazdow\\WinForms\\EwidencjaPojazdow.WinForms\\RaportForm.cs",
+              "RelativeDocumentMoniker": "RaportForm.cs",
+              "ToolTip": "C:\\Users\\marol\\Desktop\\EwidencjaPojazdow\\WinForms\\EwidencjaPojazdow.WinForms\\RaportForm.cs [Projekt]",
+              "RelativeToolTip": "RaportForm.cs [Projekt]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T14:30:09.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\marol\\Desktop\\EwidencjaPojazdow\\WinForms\\EwidencjaPojazdow.WinForms\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "MainForm.Designer.cs",
+              "ToolTip": "C:\\Users\\marol\\Desktop\\EwidencjaPojazdow\\WinForms\\EwidencjaPojazdow.WinForms\\MainForm.Designer.cs",
+              "RelativeToolTip": "MainForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T14:15:55.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Pojazd.cs",
+              "DocumentMoniker": "C:\\Users\\marol\\Desktop\\EwidencjaPojazdow\\WinForms\\EwidencjaPojazdow.WinForms\\Pojazd.cs",
+              "RelativeDocumentMoniker": "Pojazd.cs",
+              "ToolTip": "C:\\Users\\marol\\Desktop\\EwidencjaPojazdow\\WinForms\\EwidencjaPojazdow.WinForms\\Pojazd.cs",
+              "RelativeToolTip": "Pojazd.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T14:00:01.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\marol\\Desktop\\EwidencjaPojazdow\\WinForms\\EwidencjaPojazdow.WinForms\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\marol\\Desktop\\EwidencjaPojazdow\\WinForms\\EwidencjaPojazdow.WinForms\\MainForm.cs",
+              "RelativeToolTip": "MainForm.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T13:51:48.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainForm.cs [Projekt]",
+              "DocumentMoniker": "C:\\Users\\marol\\Desktop\\EwidencjaPojazdow\\WinForms\\EwidencjaPojazdow.WinForms\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\marol\\Desktop\\EwidencjaPojazdow\\WinForms\\EwidencjaPojazdow.WinForms\\MainForm.cs [Projekt]",
+              "RelativeToolTip": "MainForm.cs [Projekt]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T13:50:50.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RaportPrzeglady.rdlc [Design]",
+              "DocumentMoniker": "C:\\Users\\marol\\Desktop\\EwidencjaPojazdow\\WinForms\\EwidencjaPojazdow.WinForms\\RaportPrzeglady.rdlc",
+              "RelativeDocumentMoniker": "RaportPrzeglady.rdlc",
+              "ToolTip": "C:\\Users\\marol\\Desktop\\EwidencjaPojazdow\\WinForms\\EwidencjaPojazdow.WinForms\\RaportPrzeglady.rdlc [Design]",
+              "RelativeToolTip": "RaportPrzeglady.rdlc [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001755|",
+              "WhenOpened": "2026-01-18T14:44:38.551Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
